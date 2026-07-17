@@ -1,0 +1,10 @@
+{
+    "vs_ia": {
+        "jugador": 0,
+        "ia": 0
+    },
+    "vs_2p": {
+        "jugador_1": 0,
+        "jugador_2": 0
+    }
+}
